@@ -1,0 +1,1 @@
+# Kaaripan-lokal-IPAS-kelas-6-SD
